@@ -1,0 +1,464 @@
+{
+  "store_version": 4,
+  "store_url": "Đã Có Bản Cập Nhật Mới",
+  "apps": [
+    {
+      "title": "VTVgo",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/fptplay.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungvtv.png",
+      "packageName": "vn.vtv.vtvgotv",
+      "versionCode": "13.12.29",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVgo-12.12.18.apks"
+    },
+    {
+      "title": "VTVgo (Bản Nhẹ)",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/fptplay.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungvtv.png",
+      "packageName": "vn.vtv.vtvgotv",
+      "versionCode": "13.12.29",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/12.6.29/VTVgo-12.12.18.apks"
+    },
+    {
+      "title": "TV360 (Bản Nặng)",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/tv360.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung360.png",
+      "packageName": "com.viettel.tv360.tv",
+      "versionCode": "6.2",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/6.2/TV360.apks"
+    },
+    {
+      "title": "TV360 (Bản Nhẹ)",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/tv360.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung360.png",
+      "packageName": "com.viettel.tv360.tv",
+      "versionCode": "6.3.1",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/6.3.1/TV360.apk"
+    },
+    {
+      "title": "VTV Prime",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/vtvpremi.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungvtvpremi.png",
+      "packageName": "vn.vtvcab.vtvprime.atv",
+      "versionCode": "1.16.0",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.16.0/vtvprime.apk"
+    },
+    {
+      "title": "Mytv Net",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/mytvlogo.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungmytv.png",
+      "packageName": "vn.mytvnet.b2cott",
+      "versionCode": "4.92.0",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.92.0/mytv.apk"
+    },
+    {
+      "title": "FPT Play",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logofpt.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungfpt.png",
+      "packageName": "net.fptplay.ottbox",
+      "versionCode": "7.34.13",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.32.11/fpt.34.13.apk"
+    },
+    {
+      "title": "FPT Play (Bản Nhẹ)",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logofpt.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungfpt.png",
+      "packageName": "net.fptplay.ottbox",
+      "versionCode": "7.34.13",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.34.13/FPT.apk",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.34.13/FPTPlay.apks"
+    },
+    {
+      "title": "VieOn",
+      "category": "Truyền hình",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/vieton.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungvieton.jpg",
+      "packageName": "com.vieon.tv",
+      "versionCode": "31.0.2",
+      "description": "Ứng dụng xem TV trực tuyến.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/31.0.2/vieon.apk"
+    },
+    {
+      "title": "YouTube TV",
+      "category": "Giải trí",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logotizen.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/chan-quang-cao-youtube.jpg",
+      "packageName": "com.google.android.youtube.tv",
+      "versionCode": "1.0.4",
+      "description": "Xem video miễn phí.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.4/youtube.1.0.4.apk"
+    },
+    {
+      "title": "YouTube TV",
+      "category": "Giải trí",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logotizen.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/chan-quang-cao-youtube.jpg",
+      "packageName": "com.google.android.youtube.tv",
+      "versionCode": "5.30.306",
+      "description": "Xem video miễn phí.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.9/Youtube.5.30.306.com.google.android.youtube.tv.apk"
+    },
+    {
+      "title": "YouTube",
+      "category": "Giải trí",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logoyoutube.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-youtube.png",
+      "packageName": "com.google.android.youtube.tv",
+      "versionCode": "5.02.306",
+      "description": "Xem video miễn phí.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/5.02/YouTube.5.02.306.com.google.android.youtube.tv.apk"
+    },
+    {
+      "title": "Smart Tube",
+      "category": "Giải trí",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/smart-tube-logo.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungsmarttube.png",
+      "packageName": "org.smarttube.stable",
+      "versionCode": "31.94",
+      "description": "Xem video miễn phí.",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/31.94/smattube.apk"
+    },
+    {
+      "title": "Tiktok Lite",
+      "category": "Giải trí",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logotiktok.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-tiktok.jpg",
+      "packageName": "com.zhiliaoapp.musiccally.go",
+      "versionCode": "39.9.3",
+      "description": "Video Giải Trí ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/39.9.3/TikTok.Lite.39.9.3.apk"
+    },
+    {
+      "title": "Mam Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/chophimlogo.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungchophim.png",
+      "packageName": "com.chophim.tv",
+      "versionCode": "1.0.5",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.5/Mam.Phim.TV.1.0.0.com.media.tv.apk"
+    },
+    {
+      "title": "Anibox Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/phim-4k.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung4k.png",
+      "packageName": "",
+      "versionCode": "2.9.6.3",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.9.6.3/anibox.apk"
+    },
+    {
+      "title": "SaiGon Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/saigonphimlogo.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungsgphim.png",
+      "packageName": "com.mvotv",
+      "versionCode": "1.2",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.2/saigonphim.apk"
+    },
+    {
+      "title": "Cobe Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logorophim.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungcobephim.png",
+      "packageName": "com.tv.rophimm",
+      "versionCode": "1.0",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0/cobephim.apk"
+    },
+    {
+      "title": "Đảo Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-dao-phim.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungdaophim.png",
+      "packageName": "me.daophim.app",
+      "versionCode": "1.1.2",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.1.2/daophim-android-1.1.2.1.apk"
+    },
+    {
+      "title": "Hi Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-hiphm.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidunghiphim.png",
+      "packageName": "com.vgo.tvbox",
+      "versionCode": "1.24.0",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.24.0/hiphim.apk"
+    },
+    {
+      "title": "NVC Phim",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-nvcphim.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-nnvcphim.png",
+      "packageName": "com.nvc.movieapp",
+      "versionCode": "3.4.5",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/3.4.5/NVC.Phim.apk"
+    },
+    {
+      "title": "HieuGa Cinema",
+      "category": "Phim Ảnh",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/hieugacinema.webp",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidunghieugacinema.png",
+      "packageName": "com.duchieuqodes.xoigacinematv",
+      "versionCode": "1.0.0",
+      "description": "Xem Phim Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.0/hieugacenima.apk"
+    },
+    {
+      "title": "Get Out",
+      "category": "Tivi Ngoại Tuyến",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/getout.png",
+      "packageName": "com.linor.vn.getout",
+      "versionCode": "2.end",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.end/getout.apk"
+    },
+    {
+      "title": "Get Out (VIP)",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/getoutlogo.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/getout.png",
+      "packageName": "com.linor.vn.getout",
+      "versionCode": "V.I.P",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.end/Get.Out.V.I.P.apk"
+    },
+    {
+      "title": "Luxubu TV",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-nho-luxubu.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-luxubu.png",
+      "packageName": "app.luxubu",
+      "versionCode": "1.0.11",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.2/luxubu.apk"
+    },
+    {
+      "title": "VietPlay TV",
+      "category": "Tivi Ngoại Tuyến",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/vietplaytv-logo.png",
+      "packageName": "com.nghenhin24h.vietplaytv",
+      "versionCode": "2.5",
+      "description": "Xem Truyền Hình Cơ Bản",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.4/K-TV.2.5.com.nghenhin24h.vietplaytv.apk"
+    },
+    {
+      "title": "TV365 (Bản Nhẹ)",
+      "category": "Tivi Ngoại Tuyến",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-365.png",
+      "packageName": "com.tvonline.hdtv",
+      "versionCode": "2.0",
+      "description": "Xem Truyền Hình Cơ Bản",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2/TV365.2.apk"
+    },
+    {
+      "title": "TV365 (Bản Nặng)",
+      "category": "Tivi Ngoại Tuyến",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-365.png",
+      "packageName": "com.tv365.xvt.app",
+      "versionCode": "V6",
+      "description": "Xem Truyền Hình Cơ Bản",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/6/TV365.-.Android.TV.+.Mobile.-.V6.apk"
+    },
+    {
+      "title": "Imedia TV",
+      "category": "Tivi Ngoại Tuyến",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/imedia-tv.png",
+      "packageName": "com.kt.apps.media.xemtv.beta",
+      "versionCode": "25.04.06.B",
+      "description": "Xem Truyền Hình Cơ Bản",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/25.04.06/iMedia-25.04.06.B.apk"
+    },
+    {
+      "title": "HS TV",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-hstv.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-hstv.png",
+      "packageName": "com.exammple.hstivi",
+      "versionCode": "99.9.9",
+      "description": "Xem Truyền Hình Cơ Bản",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/99.9.9/HSTIVI_2.6.apk"
+    },
+    {
+      "title": "Hong TV (Bản Nặng)",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-hongtv.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-hogtv.png",
+      "packageName": "com.example.hongtv",
+      "versionCode": "4.0",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.0/hongtv.apk"
+    },
+    {
+      "title": "Hong TV (Bản Mới)",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-hongtv.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung-hogtv.png",
+      "packageName": "com.example.hongtv",
+      "versionCode": "4.0",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.0/HongTV.5.5.2.com.example.hongtv.apk"
+    },
+    {
+      "title": "Tình Là gì",
+      "category": "Tivi Ngoại Tuyến",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-tlg.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidunng.png",
+      "packageName": "com.sports.tv",
+      "versionCode": "4.0",
+      "description": "Xem Bóng Đá Miễn Phí",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1/TinhLaGi.apk"
+    },
+    {
+      "title": "Ezviz TV",
+      "category": "Xem Camera",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logoezviz.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungeziz.png",
+      "packageName": "com.ezviz.tv",
+      "versionCode": "1.1.1.0408",
+      "description": "Quan sát Cammera",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.1.1.0408/EZIZ.apk"
+    },
+    {
+      "title": "Imou Life",
+      "category": "Xem Camera",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logoimou.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/imounoidung-1.jpg",
+      "packageName": "com.imoulife.pad",
+      "versionCode": "1.8.0",
+      "description": "Quan sát Cammera",
+      "downloadUrl": "",
+      "apksUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.1/ImouLife.apks"
+    },
+    {
+      "title": "Yoosee",
+      "category": "Xem Camera",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logoyoosee.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungyousee.png",
+      "packageName": "com.yoosee",
+      "versionCode": "00.46.06.17",
+      "description": "Quan sát Cammera",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/00.46.06.17/yousee.apk"
+    },
+    {
+      "title": "KB Vision",
+      "category": "Xem Camera",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logokbvison.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidunkbvison.png",
+      "packageName": "com.mm.android.direct.KBVISIONVIEWPlus",
+      "versionCode": "4.0",
+      "description": "Quan sát Cammera",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4/KB.apk"
+    },
+    {
+      "title": "Cập Nhật Mới TAV Store",
+      "category": "Ứng Dụng TAV",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-tav.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-tav.jpg",
+      "packageName": "com.tt.capnhat",
+      "versionCode": "4.2",
+      "description": "Kho Ứng Dụng",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/4.1/app-release.apk"
+    },
+    {
+      "title": "Giọng Nói TAV",
+      "category": "Ứng Dụng TAV",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/a6253454f6ad77f32ebc.jpg",
+      "packageName": "com.alphainventor.filemanager",
+      "versionCode": "28.8",
+      "description": "ITV KIKI 3.0 ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/8.0/itvkiki.28-8.apk"
+    },
+    {
+      "title": "NETBOX Karaoke",
+      "category": "Ứng Dụng TAV",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-smart-karaoke.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/smart-karaoke.png",
+      "packageName": "",
+      "versionCode": "1.0.21",
+      "description": " ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.0.21/net_karaoke_box_1.0.21_release.apk"
+    },
+    {
+      "title": "LeanKeyboard",
+      "category": "Tiện ích",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/icon.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/f2c84b0f72775fdbf0a9ed88dbce95d9-fgraphic.png",
+      "packageName": "org.liskovsoft.androidtv.rukeyboard",
+      "versionCode": "6.1.36",
+      "description": "Bàn phím ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/6.1.36/learkey.board.apk"
+    },
+    {
+      "title": "File Manager+",
+      "category": "Tiện ích",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/file-manager.png",
+      "packageName": "com.alphainventor.filemanager",
+      "versionCode": "3.1.8",
+      "description": "quản Lý Dữ Liệu ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/3/file.manager.+.apk"
+    },
+    {
+      "title": "Trình Duyệt Coccoc",
+      "category": "Tiện ích",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-coccoc.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungcococ.png",
+      "packageName": "com.coccoc.trinhduyet_tvlite",
+      "versionCode": "1.6",
+      "description": "Trình Duyệt Website ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/1.6/C.c.C.c.TV.Browser.Lite.1.6.com.coccoc.trinhduyet_tvlite.apk"
+    },
+    {
+      "title": "Downloader",
+      "category": "Tiện ích",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/downloader.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidungdownloader.png",
+      "packageName": "com.esaba.downloader",
+      "versionCode": "2.0.3",
+      "description": "Tải Ứng Dụng Theo Code ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.0.3/Downloader.9999.9.9.9.com.esaba.downloader.apk"
+    },
+    {
+      "title": "Air Screen",
+      "category": "Tiện ích",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/G40NNT2d-icon.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/noidung.png",
+      "packageName": "com.esaba.downloader",
+      "versionCode": "2.0.3",
+      "description": "Phản Chiếu Hình Ảnh Điện Thoại ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/2.18.1/AirScreen.apk"
+    },
+    {
+      "title": "Google 7.9",
+      "category": "Tiện ích",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-google.png",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/hoiquanvn/TT-Shop@main/images/logo-google.png",
+      "packageName": "",
+      "versionCode": "7.9",
+      "description": "Google For Android TV ",
+      "downloadUrl": "https://github.com/hoiquanvn/TT-Shop/releases/download/7.9/Google.7.9.20231101.2.com.google.android.katniss.apk"
+    }
+  ]
+}
